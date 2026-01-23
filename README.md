@@ -32,9 +32,13 @@ This project follows medallion-style architecture, with a single database(OLIST_
  ### Schemas:
 
 -`UTIL` – utility objects such as stages and file formats
+
 -`STAGING` – raw file landing tables 
+
 -`BRONZE` – minimally processed structured raw data
+
 -`SILVER` – cleaned and standardized tables
+
 -`GOLD` – business‑ready fact and dimension tables
 
 
