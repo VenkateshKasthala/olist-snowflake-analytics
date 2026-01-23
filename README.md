@@ -16,8 +16,6 @@ How long deliveries actually take vs. expected dates, and where delays occur.
 
 Which products, categories, and sellers drive most of the volume and value.
 
-The pipeline turns raw marketplace exports into consistent, query‑friendly models that a data analyst or BI tool can plug into directly for decision‑making.
-
 
 ## Data Source
 
@@ -33,11 +31,11 @@ This project follows medallion-style architecture, with a single database(OLIST_
 
  ### Schemas:
 
-UTIL – utility objects such as stages and file formats
-STAGING – raw file landing tables 
-BRONZE – minimally processed structured raw data
-SILVER – cleaned and standardized tables
-GOLD – business‑ready fact and dimension tables
+-`UTIL` – utility objects such as stages and file formats
+-`STAGING` – raw file landing tables 
+-`BRONZE` – minimally processed structured raw data
+-`SILVER` – cleaned and standardized tables
+-`GOLD` – business‑ready fact and dimension tables
 
 
 ## UTIL Schema
